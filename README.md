@@ -110,6 +110,10 @@ z anh mua dthoai mới cho em nha   →   vậy anh mua điện thoại mới ch
   <img src="https://img.shields.io/badge/Faithfulness-0.949%20%E2%86%92%200.977-2CB1BC?style=for-the-badge" alt="Faithfulness 0.949 to 0.977" />
 </p>
 
+<p align="center">
+  <img src="assets/medical-rag-architecture.png" width="100%" alt="Medical RAG architecture: offline phase builds BM25 and BGE-M3 dense indexes from 49,513 PubMed abstracts; online phase fuses BM25 and dense retrieval with RRF, reranks the top 50 with BGE Reranker v2-M3, and sends the top 10 to Qwen3.6-35B-A3B with a zero-shot prompt to produce an answer with PMID citations" />
+</p>
+
 - **Hybrid retrieval:** BM25 + BGE-M3 fused with Reciprocal Rank Fusion reaches **0.927 Recall@50** on 2,000 questions, beating sparse (0.912) and dense (0.832) search alone.
 - **Cross-encoder reranker** lifted Recall@10 from **0.704 to 0.755**.
 - **Full system** raised faithfulness from **0.949 to 0.977** over a BM25 RAG baseline on 100 held-out questions.
